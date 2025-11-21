@@ -6,8 +6,6 @@ Script PRO que configura toda a stack PulseCheck (FIAP GS2):
 -   Banco MySQL com seed completo
 -   Front-end mobile (React Native + Expo)
 -   Docker silencioso
--   Header RGB animado
--   Spinner + barra de progresso
 -   Flag `--reset` para limpeza segura
 
 ------------------------------------------------------------------------
@@ -96,9 +94,7 @@ Se "s", ele:
 
   Recurso              Descrição
   -------------------- ---------------------------------------
-  RGB Header           Animação Matrix de 6 segundos
-  Barra de progresso   6 etapas principais
-  Spinner animado      Durante tarefas longas
+
   Reset seguro         Apenas recursos PulseCheck
   Docker silencioso    Sem logs poluídos
   Auto .env            IP local configurado automaticamente
@@ -108,8 +104,3 @@ Se "s", ele:
 ------------------------------------------------------------------------
 
 ## 🎉 Obrigado por usar o Setup PulseCheck!
-
-Se quiser expandir para: - versão instalável `.pkg` - interface TUI com
-menus - logs avançados - monitoramento da stack
-
-... é só pedir! 😎
